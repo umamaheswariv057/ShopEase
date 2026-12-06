@@ -6,7 +6,7 @@ import "./App.css";
 
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/ShopEase">
       <App />
     </BrowserRouter>
   </React.StrictMode>
